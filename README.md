@@ -8,7 +8,11 @@ You inspect papers at a 1991 border booth for three days (and a final fourth). E
 
 ![The booth: the Ministry Computer approves a forged passport](docs/booth.png)
 
-[▶ Watch the 22-second trailer](docs/trailer.mp4)
+
+
+https://github.com/user-attachments/assets/da58bbcd-fe75-4aaa-8b03-8f04c1accd85
+
+
 
 ### Download and play (Windows)
 
